@@ -1,2 +1,5 @@
 # Zava-catalog-api
-[FlowLens Demo] Product catalog REST API — Team: Catalog API, Group: ZavaRetail
+
+Product catalog REST API
+
+Update 1 by James Chen
